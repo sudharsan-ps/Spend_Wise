@@ -25,3 +25,5 @@ table { width:100%; border-collapse:collapse; } th,td { text-align:left; padding
 .total { font-size:1.6rem; font-weight:700; margin:0 0 12px; } .total small { font-size:.8rem; font-weight:400; color:var(--muted); }
 .bar-row { display:grid; grid-template-columns:90px 1fr 80px; gap:8px; align-items:center; font-size:.85rem; margin:6px 0; }
 .bar { background:var(--line); border-radius:99px; height:8px; } .bar div { background:var(--brand); height:100%; border-radius:99px; }
+.form .row > label { min-width: 0; }
+.form .row input { width: 100%; }
