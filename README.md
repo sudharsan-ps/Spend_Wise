@@ -109,10 +109,6 @@ I tested the frontend by hand: adding, editing and deleting expenses, each filte
 
 ## How I used AI
 
-I used AI tools for this project, and I want to be clear about where.
-
-
-
 **Code0** (running on GitHub Copilot CLI as its agent) is what I used to understand and review the code. Here is what I did with it:
 
 ### 1. Understanding the architecture
